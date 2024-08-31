@@ -1,7 +1,7 @@
 # Linux Setup
 ## Notes
 + There's now a docker container that gets published so these steps aren't really needed unless setting up on a base machine
-+ You can see [computer setup](https://github.com/cole-titze/computer-setup)
++ You can see [computer setup](https://github.com/cole-titze/computer-setup/tree/main/rpi) for more information
 ## Machine Setup
 + Install git lfs (large file storage)
 ```
